@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>Token Viewer</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+
+    <!-- 헤더 -->
+    <div class="header">
+      <div class="header-title">
+        <span>🔑</span>
+        <h1>Token Viewer</h1>
+      </div>
+      <div class="url-bar" id="currentUrl">로딩 중...</div>
+    </div>
+
+    <!-- 검색 & 필터 -->
+    <div class="controls">
+      <input type="text" id="searchInput" placeholder="🔍 키 이름 검색..." class="search-input">
+      <div class="toggle-group">
+        <button class="toggle-btn active" id="allBtn">전체</button>
+        <button class="toggle-btn" id="tokenBtn">토큰만</button>
+      </div>
+    </div>
+
+    <!-- 툴바 -->
+    <div class="toolbar">
+      <span class="count-info">
+        항목 <span class="count-badge" id="countBadge">0</span>
+      </span>
+      <div class="action-buttons">
+        <button id="refreshBtn" class="action-btn">🔄 새로고침</button>
+        <button id="clearBtn" class="action-btn danger">🗑️ 전체 삭제</button>
+      </div>
+    </div>
+
+    <!-- 목록 -->
+    <div id="tokenList" class="token-list"></div>
+
+    <!-- 빈 상태 -->
+    <div id="emptyState" class="empty-state hidden">
+      <div class="empty-icon">📭</div>
+      <p>저장된 데이터가 없습니다</p>
+    </div>
+
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

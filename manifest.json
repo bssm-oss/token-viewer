@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "LocalStorage Token Viewer",
+  "version": "1.0.0",
+  "description": "LocalStorage에 저장된 토큰을 확인하고 JWT를 디코딩하는 확장 프로그램",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "clipboardWrite"
+  ],
+  "host_permissions": ["<all_urls>"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Token Viewer"
+  }
+}
